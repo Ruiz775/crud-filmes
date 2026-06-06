@@ -6,7 +6,8 @@ session_destroy();
 if (!isset($_SESSION['filmes'])) {
     $_SESSION['filmes'] = [
         ['id' => 1, 'titulo' => 'O Poderoso Chefão', 'diretor' => 'Francis Ford Coppola'],
-        ['id' => 1, 'titulo' => 'James', 'diretor' => 'Francis Ford Coppola']
+        ['id' => 2, 'titulo' => 'James', 'diretor' => 'Francis Ford Coppola'],
+        ['id' => 3, 'titulo' => 'Gustavo o Mestre', 'diretor' => 'Ruiz']
     ];
 }
 //teste157
@@ -131,7 +132,11 @@ if (isset($_POST['salvar_edicao'])) {
 </head>
 <body>
 
+
     <h1>Catálogo de Filmes da Maria</h1>
+
+    <h1>Filmes Favoritos do James</h1>
+
 
     <div class="container">
         <h2><?php echo $filmeEditando ? 'Editar Filme' : 'Novo Filme'; ?></h2>
