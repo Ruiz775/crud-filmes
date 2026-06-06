@@ -131,7 +131,7 @@ if (isset($_POST['salvar_edicao'])) {
 </head>
 <body>
 
-    <h1>Sistema de Cadastro de Filmes</h1>
+    <h1>Catálogo de Filmes da Maria</h1>
 
     <div class="container">
         <h2><?php echo $filmeEditando ? 'Editar Filme' : 'Novo Filme'; ?></h2>
